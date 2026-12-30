@@ -1,20 +1,24 @@
 
-# Blackjack
+# C++ Games
 
-A simple Blackjack game developed in C++.
+Small games developed in C++ as programming exercises.
 
-## Features
+## Blackjack
 - Random card generation
-- Player points system
 - Hit and stay
-- Split
-- Double
+- Split and double
+- Points system
 - Ace value calculation
-- Dealer logic
+
+## Risiko
+- Random dice rolls
+- Attack and defense turns
+- Troop management
+- Win and lose conditions
 
 ## Concepts
-- Arrays
 - Functions
+- Arrays
 - Loops
 - Conditional statements
 - Random numbers
