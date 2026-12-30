@@ -22,6 +22,12 @@ Small games developed in C++ as programming exercises.
 - Random slot reels
 - Different winning multipliers
 
+## Tic Tac Toe
+- Two player game
+- 3x3 game board
+- Win and draw detection
+- Input validation
+
 ## Concepts
 - Functions
 - Arrays
