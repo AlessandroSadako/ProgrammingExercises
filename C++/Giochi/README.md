@@ -16,6 +16,12 @@ Small games developed in C++ as programming exercises.
 - Troop management
 - Win and lose conditions
 
+## Slot Machine
+- Virtual points system
+- Betting system
+- Random slot reels
+- Different winning multipliers
+
 ## Concepts
 - Functions
 - Arrays
